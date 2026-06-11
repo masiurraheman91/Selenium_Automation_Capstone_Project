@@ -1,16 +1,18 @@
 pipeline {
+
     agent any
 
     tools {
-        jdk 'JDK21'
-        maven 'Maven'
+        jdk 'jdk21'
+        maven 'Maven3'
     }
 
     stages {
 
         stage('Checkout SCM') {
             steps {
-                git 'https://github.com/masiurraheman91/Selenium_Automation_Capstone_Project.git'
+                git branch: 'main',
+                    url: 'https://github.com/masiurraheman91/Selenium_Automation_Capstone_Project.git'
             }
         }
 
@@ -22,7 +24,7 @@ pipeline {
 
         stage('Compile') {
             steps {
-                bat 'mvn compile'
+                bat 'mvn clean compile'
             }
         }
 
@@ -34,7 +36,7 @@ pipeline {
 
         stage('Package') {
             steps {
-                bat 'mvn package'
+                bat 'mvn package -DskipTests'
             }
         }
     }
