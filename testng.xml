@@ -1,0 +1,22 @@
+
+
+<suite name="CapstoneProjectSuite">
+
+    <test name="AllAutomationTests">
+
+        <classes>
+
+            <class name="testCases.FormTest"/>
+            <class name="testCases.DatePickerTest"/>
+            <class name="testCases.AlertTest"/>
+            <class name="testCases.WindowTest"/>
+            <class name="testCases.ActionsTest"/>
+            <class name="testCases.FileUploadTest"/>
+            <class name="testCases.HyperLinkTest"/>
+            <class name="testCases.ShadowDomTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
